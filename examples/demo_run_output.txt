@@ -1,0 +1,91 @@
+Using provider: MockProvider
+
+======================================================================
+IDEA 1
+======================================================================
+Many college students miss campus club events because announcements are scattered
+    across WhatsApp groups, Instagram stories, and posters that get taken down. We are
+    building CampusPulse, a mobile app where college clubs post events to a single
+    unified calendar, and students get personali...
+
+--- STRUCTURED FEEDBACK ---
+{
+  "is_valid_input": true,
+  "viability_score": 65,
+  "score_breakdown": {
+    "problem_clarity": 6,
+    "market_definition": 17,
+    "differentiation": 14,
+    "feasibility": 15,
+    "business_model": 13
+  },
+  "strengths": [
+    "The target user group is identifiable rather than 'everyone'.",
+    "There is an attempt to explain what makes this different from existing options."
+  ],
+  "key_risks": [
+    "Execution risk: even well-scoped ideas commonly underestimate distribution/customer acquisition effort."
+  ],
+  "recommendations": [
+    "Talk to 10 potential users this week and rewrite the problem statement using their exact words.",
+    "Define one specific revenue mechanism (subscription, commission, one-time fee) and a rough price point."
+  ]
+}
+
+======================================================================
+IDEA 2
+======================================================================
+We want to build an app that uses AI to help people be more productive. It will
+    have to-do lists, reminders, and a chatbot that motivates you every day. Everyone
+    struggles with productivity so the market is huge. We think students, professionals,
+    and even businesses will want to use it b...
+
+--- STRUCTURED FEEDBACK ---
+{
+  "is_valid_input": true,
+  "viability_score": 71,
+  "score_breakdown": {
+    "problem_clarity": 13,
+    "market_definition": 19,
+    "differentiation": 9,
+    "feasibility": 17,
+    "business_model": 13
+  },
+  "strengths": [
+    "The target user group is identifiable rather than 'everyone'."
+  ],
+  "key_risks": [
+    "The idea does not explain why users would switch from existing alternatives."
+  ],
+  "recommendations": [
+    "Talk to 10 potential users this week and rewrite the problem statement using their exact words.",
+    "Define one specific revenue mechanism (subscription, commission, one-time fee) and a rough price point."
+  ]
+}
+
+======================================================================
+IDEA 3
+======================================================================
+AI app for students, will be great, trust me.
+
+--- STRUCTURED FEEDBACK ---
+{
+  "is_valid_input": false,
+  "viability_score": 0,
+  "score_breakdown": {
+    "problem_clarity": 0,
+    "market_definition": 0,
+    "differentiation": 0,
+    "feasibility": 0,
+    "business_model": 0
+  },
+  "strengths": [],
+  "key_risks": [
+    "Submitted text is too short to evaluate as a startup idea (fewer than 15 words)."
+  ],
+  "recommendations": [
+    "Resubmit with a clear description of the problem being solved.",
+    "Include who the target customer is and how the product makes money."
+  ]
+}
+

@@ -1,0 +1,22 @@
+{
+  "input_idea": "AI app for students, will be great, trust me.",
+  "output": {
+    "is_valid_input": false,
+    "viability_score": 0,
+    "score_breakdown": {
+      "problem_clarity": 0,
+      "market_definition": 0,
+      "differentiation": 0,
+      "feasibility": 0,
+      "business_model": 0
+    },
+    "strengths": [],
+    "key_risks": [
+      "Submitted text is too short to evaluate as a startup idea (fewer than 15 words)."
+    ],
+    "recommendations": [
+      "Resubmit with a clear description of the problem being solved.",
+      "Include who the target customer is and how the product makes money."
+    ]
+  }
+}

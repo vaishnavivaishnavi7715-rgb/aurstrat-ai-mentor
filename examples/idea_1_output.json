@@ -1,0 +1,25 @@
+{
+  "input_idea": "Many college students miss campus club events because announcements are scattered\n    across WhatsApp groups, Instagram stories, and posters that get taken down. We are\n    building CampusPulse, a mobile app where college clubs post events to a single\n    unified calendar, and students get personalized notifications based on their\n    interests (sports, tech, arts). Unlike generic event apps, we integrate directly\n    with student ID systems so RSVPs can double as attendance tracking for club\n    reports, which clubs currently do manually. We will charge colleges a small annual\n    licensing fee per campus rather than charging students, since clubs have budget\n    lines for this and students do not. Our first pilot will be our own 15,000-student\n    campus, where we already have relationships with 6 club presidents willing to test it.",
+  "output": {
+    "is_valid_input": true,
+    "viability_score": 67,
+    "score_breakdown": {
+      "problem_clarity": 7,
+      "market_definition": 15,
+      "differentiation": 14,
+      "feasibility": 17,
+      "business_model": 14
+    },
+    "strengths": [
+      "The target user group is identifiable rather than 'everyone'.",
+      "There is an attempt to explain what makes this different from existing options."
+    ],
+    "key_risks": [
+      "Execution risk: even well-scoped ideas commonly underestimate distribution/customer acquisition effort."
+    ],
+    "recommendations": [
+      "Talk to 10 potential users this week and rewrite the problem statement using their exact words.",
+      "Define one specific revenue mechanism (subscription, commission, one-time fee) and a rough price point."
+    ]
+  }
+}

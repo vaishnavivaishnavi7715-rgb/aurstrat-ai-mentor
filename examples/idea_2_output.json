@@ -1,0 +1,25 @@
+{
+  "input_idea": "We want to build an app that uses AI to help people be more productive. It will\n    have to-do lists, reminders, and a chatbot that motivates you every day. Everyone\n    struggles with productivity so the market is huge. We think students, professionals,\n    and even businesses will want to use it because staying organized is important for\n    everyone. The app will be free to use and we will figure out monetization later once\n    we have a lot of users. We believe if we build a clean and simple interface, people\n    will naturally switch from apps like Notion or Todoist because ours will feel nicer\n    and be powered by AI which makes it smarter than existing to-do apps.",
+  "output": {
+    "is_valid_input": true,
+    "viability_score": 66,
+    "score_breakdown": {
+      "problem_clarity": 12,
+      "market_definition": 20,
+      "differentiation": 6,
+      "feasibility": 17,
+      "business_model": 11
+    },
+    "strengths": [
+      "The target user group is identifiable rather than 'everyone'."
+    ],
+    "key_risks": [
+      "No clear monetization path is described - it's unclear how this idea generates revenue.",
+      "The idea does not explain why users would switch from existing alternatives."
+    ],
+    "recommendations": [
+      "Talk to 10 potential users this week and rewrite the problem statement using their exact words.",
+      "Define one specific revenue mechanism (subscription, commission, one-time fee) and a rough price point."
+    ]
+  }
+}
